@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3000+ Google Bard AI Prompts - Only $10</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Satisfy&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #0b0b0c; color: #fff; overflow-x: hidden; }
+        .font-script { font-family: 'Satisfy', cursive; }
+
+        @keyframes reveal {
+            from { opacity: 0; transform: translateY(30px); filter: blur(4px); }
+            to { opacity: 1; transform: translateY(0); filter: blur(0); }
+        }
+        .animate-reveal {
+            animation: reveal 1s ease-out both;
+            animation-timeline: view();
+            animation-range: entry 10% cover 30%;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        .animate-float { animation: float 4s ease-in-out infinite; }
+
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(245, 158, 11, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(245, 158, 11, 0.6), 0 0 60px rgba(245, 158, 11, 0.2); }
+        }
+        .animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        .animate-shimmer {
+            background: linear-gradient(90deg, #f59e0b 0%, #fde68a 25%, #f59e0b 50%, #fde68a 75%, #f59e0b 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmer 3s linear infinite;
+        }
+
+        @keyframes count-up {
+            from { opacity: 0; transform: scale(0.5); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes slide-in-left {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes slide-in-right {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        .hero-bg-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(245, 158, 11, 0.12) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .category-card {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        .category-card:hover {
+            border-color: rgba(245, 158, 11, 0.3);
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px -15px rgba(245, 158, 11, 0.15);
+        }
+        .category-card:hover .cat-icon {
+            background: rgba(245, 158, 11, 0.2);
+            color: #f59e0b;
+        }
+
+        .mockup-screen {
+            background: linear-gradient(145deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        .guarantee-badge {
+            background: linear-gradient(135deg, rgba(245, 158, 11, 0.1) 0%, rgba(245, 158, 11, 0.05) 100%);
+            border: 1px solid rgba(245, 158, 11, 0.3);
+        }
+
+        .sticky-buy {
+            transform: translateY(100%);
+            transition: transform 0.4s ease;
+        }
+        .sticky-buy.visible {
+            transform: translateY(0);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+        .faq-answer.open {
+            max-height: 300px;
+            padding-top: 12px;
+        }
+
+        .toast {
+            transform: translateY(100px);
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0b0b0c; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: #f59e0b; }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="absolute top-0 left-0 w-full z-50 p-6">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-amber-500 rounded-lg flex items-center justify-center">
+                    <i data-lucide="sparkles" class="w-5 h-5 text-[#0b0b0c]"></i>
+                </div>
+                <span class="text-lg font-semibold tracking-tight">BardPrompts</span>
+            </div>
+            <a href="https://www.checkout-ds24.com/redir/549059/JAIRAMSINGH/" class="hidden md:inline-flex items-center gap-2 bg-amber-500 text-[#0b0b0c] px-5 py-2.5 rounded-full text-sm font-medium hover:bg-amber-200 transition-colors" style="box-shadow: 0 10px 15px -3px rgba(245,158,11,0.2);">
+                Get Copy — $10
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Glow -->
+        <div class="hero-bg-glow top-[-200px] left-1/2 -translate-x-1/2"></div>
+        <div class="hero-bg-glow bottom-[-300px] right-[-200px] opacity-50"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 pt-32 pb-20 flex flex-col lg:flex-row items-center gap-16">
+            <!-- Left Content -->
+            <div class="flex-1 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-8">
+                    <span class="w-2 h-2 bg-amber-500 rounded-full animate-pulse"></span>
+                    <span class="text-xs font-medium uppercase tracking-wide text-slate-300">Limited Time Offer</span>
+                </div>
+
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-medium tracking-tight leading-[1.05] mb-6">
+                    <span class="animate-shimmer">3000+</span><br>
+                    <span class="text-white">Google Bard</span><br>
+                    <span class="text-white">AI Prompts</span>
+                </h1>
+
+                <p class="text-slate-400 text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                    Google Bard is Google's AI chat tool that provides <span class="text-slate-200">human-like conversations</span>. 
+                    Unlock its full potential with our professionally crafted prompt collection across 10+ categories.
+                </p>
+
+                <!-- Price -->
+                <div class="flex items-center gap-4 justify-center lg:justify-start mb-8">
+                    <span class="text-slate-500 text-2xl line-through">$49</span>
+                    <span class="text-amber-500 text-6xl font-bold">Only $10</span>
+                    <span class="bg-red-500/20 text-red-400 text-xs font-semibold px-3 py-1 rounded-full">-80% OFF</span>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
+                    <a href="#buy" class="animate-pulse-glow inline-flex items-center gap-3 bg-amber-500 text-[#0b0b0c] px-8 py-4 rounded-full text-base font-semibold hover:bg-amber-200 transition-colors">
+                        <i data-lucide="zap" class="w-5 h-5"></i>
+                        GET YOUR COPY NOW!
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#categories" class="inline-flex items-center gap-2 text-slate-400 hover:text-white px-6 py-4 rounded-full border border-white/10 hover:border-white/20 transition-all text-sm font-medium">
+                        <i data-lucide="grid-3x3" class="w-4 h-4"></i>
+                        View Categories
+                    </a>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="flex items-center gap-6 mt-8 justify-center lg:justify-start">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="shield-check" class="w-4 h-4 text-amber-500"></i>
+                        <span class="text-xs text-slate-400">60-Day Guarantee</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="download" class="w-4 h-4 text-amber-500"></i>
+                        <span class="text-xs text-slate-400">Instant Download</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="lock" class="w-4 h-4 text-amber-500"></i>
+                        <span class="text-xs text-slate-400">Secure Payment</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right - Mockup -->
+            <div class="flex-1 animate-float">
+                <div class="mockup-screen shadow-2xl max-w-lg mx-auto">
+                    <!-- Browser Top Bar -->
+                    <div class="flex items-center gap-2 px-4 py-3 bg-black/30 border-b border-white/5">
+                        <div class="flex gap-1.5">
+                            <div class="w-3 h-3 rounded-full bg-red-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-yellow-500/80"></div>
+                            <div class="w-3 h-3 rounded-full bg-green-500/80"></div>
+                        </div>
+                        <div class="flex-1 bg-white/5 rounded-md px-3 py-1.5 mx-2">
+                            <span class="text-[10px] text-slate-500">bard.google.com</span>
+                        </div>
+                    </div>
+                    <!-- Bard UI -->
+                    <div class="p-6">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-8 h-8 rounded-full bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center">
+                                <i data-lucide="bot" class="w-4 h-4 text-white"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">Bard AI</p>
+                                <p class="text-[10px] text-green-400">Online</p>
+                            </div>
+                        </div>
+                        <!-- Chat Messages -->
+                        <div class="space-y-4 mb-6">
+                            <div class="bg-white/5 rounded-2xl rounded-tl-md px-4 py-3 max-w-[85%]">
+                                <p class="text-xs text-slate-300 leading-relaxed">Hello! I'm Bard, Google's AI assistant. How can I help you today?</p>
+                            </div>
+                            <div class="bg-amber-500/10 border border-amber-500/20 rounded-2xl rounded-tr-md px-4 py-3 max-w-[85%] ml-auto">
+                                <p class="text-xs text-amber-200 leading-relaxed">Write a detailed financial analysis report for Q4 2024 with market trends and predictions...</p>
+                            </div>
+                            <div class="bg-white/5 rounded-2xl rounded-tl-md px-4 py-3 max-w-[85%]">
+                                <p class="text-xs text-slate-300 leading-relaxed">Here's a comprehensive Q4 2024 Financial Analysis Report covering market trends, key metrics, and strategic predictions for the upcoming fiscal year...</p>
+                            </div>
+                        </div>
+                        <!-- Input -->
+                        <div class="flex items-center gap-2 bg-white/5 rounded-full px-4 py-2.5 border border-white/10">
+                            <i data-lucide="paperclip" class="w-4 h-4 text-slate-500"></i>
+                            <span class="text-[11px] text-slate-500 flex-1">Ask Bard anything...</span>
+                            <div class="w-7 h-7 bg-amber-500 rounded-full flex items-center justify-center">
+                                <i data-lucide="send" class="w-3.5 h-3.5 text-[#0b0b0c]"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce">
+            <span class="text-[10px] text-slate-500 uppercase tracking-widest">Scroll</span>
+            <i data-lucide="chevron-down" class="w-4 h-4 text-slate-500"></i>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="relative border-y border-white/5 bg-[#121212]">
+        <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center animate-reveal">
+                <p class="text-3xl md:text-4xl font-bold text-amber-500" data-count="3000">3000+</p>
+                <p class="text-xs text-slate-500 mt-2 uppercase tracking-wide">AI Prompts</p>
+            </div>
+            <div class="text-center animate-reveal">
+                <p class="text-3xl md:text-4xl font-bold text-white">10+</p>
+                <p class="text-xs text-slate-500 mt-2 uppercase tracking-wide">Categories</p>
+            </div>
+            <div class="text-center animate-reveal">
+                <p class="text-3xl md:text-4xl font-bold text-white">50K+</p>
+                <p class="text-xs text-slate-500 mt-2 uppercase tracking-wide">Happy Customers</p>
+            </div>
+            <div class="text-center animate-reveal">
+                <p class="text-3xl md:text-4xl font-bold text-white">4.9</p>
+                <p class="text-xs text-slate-500 mt-2 uppercase tracking-wide">⭐ Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- What is Google Bard -->
+    <section class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="flex-1 animate-reveal">
+                    <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-6">
+                        <i data-lucide="info" class="w-3.5 h-3.5 text-amber-500"></i>
+                        <span class="text-xs font-medium uppercase tracking-wide text-slate-300">About Google Bard</span>
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-6">
+                        What is <span class="text-amber-500">Google Bard</span>?
+                    </h2>
+                    <p class="text-slate-400 leading-relaxed mb-6">
+                        Google Bard is Google's revolutionary AI chat tool designed to provide <span class="text-slate-200">human-like conversations</span>. 
+                        Powered by advanced language models, Bard can help you write, analyze, create, and solve problems across virtually any domain.
+                    </p>
+                    <p class="text-slate-400 leading-relaxed mb-8">
+                        But without the right prompts, you're leaving 90% of its power untapped. Our <span class="text-amber-500 font-medium">3000+ curated prompts</span> 
+                        act as your shortcut to getting extraordinary results every single time.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="brain" class="w-4 h-4 text-amber-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">Human-Like Responses</p>
+                                <p class="text-xs text-slate-500 mt-1">Natural, conversational AI output</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="rocket" class="w-4 h-4 text-amber-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">10x Productivity</p>
+                                <p class="text-xs text-slate-500 mt-1">Get better results in less time</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="copy" class="w-4 h-4 text-amber-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">Copy & Paste Ready</p>
+                                <p class="text-xs text-slate-500 mt-1">Use prompts instantly, no editing</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                <i data-lucide="refresh-cw" class="w-4 h-4 text-amber-500"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm font-medium">Free Updates</p>
+                                <p class="text-xs text-slate-500 mt-1">Lifetime access to new prompts</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 animate-reveal">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-gradient-to-br from-amber-500/10 to-transparent rounded-3xl blur-2xl"></div>
+                        <img src="https://picsum.photos/seed/bard-ai-concept/600/500.jpg" alt="Google Bard AI" class="relative rounded-2xl border border-white/10 w-full object-cover" style="aspect-ratio: 6/5;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="py-24 relative">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-amber-500/5 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-16 animate-reveal">
+                <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-2 mb-6">
+                    <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-amber-500"></i>
+                    <span class="text-xs font-medium uppercase tracking-wide text-slate-300">10+ Categories</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-4">
+                    Prompts for <span class="text-amber-500">Every</span> Need
+                </h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">From finance to fitness, marketing to music — we've got prompts covering all major professional and personal domains.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
+                <!-- Category Cards -->
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="trending-up" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Finance</h3>
+                    <p class="text-[11px] text-slate-500">300+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="heart-pulse" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Health & Fitness</h3>
+                    <p class="text-[11px] text-slate-500">280+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="megaphone" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Marketing</h3>
+                    <p class="text-[11px] text-slate-500">350+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="code-2" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Programming</h3>
+                    <p class="text-[11px] text-slate-500">320+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="pen-tool" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Copywriting</h3>
+                    <p class="text-[11px] text-slate-500">290+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="graduation-cap" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Education</h3>
+                    <p class="text-[11px] text-slate-500">250+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="briefcase" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Business</h3>
+                    <p class="text-[11px] text-slate-500">310+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="music" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Music & Audio</h3>
+                    <p class="text-[11px] text-slate-500">180+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="utensils" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Food & Cooking</h3>
+                    <p class="text-[11px] text-slate-500">200+ prompts</p>
+                </div>
+                <div class="category-card bg-[#121212] rounded-2xl p-6 text-center animate-reveal">
+                    <div class="cat-icon w-12 h-12 mx-auto rounded-xl bg-white/5 flex items-center justify-center mb-4 transition-all duration-300">
+                        <i data-lucide="sparkles" class="w-5 h-5 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-sm font-medium mb-1">Creative Writing</h3>
+                    <p class="text-[11px] text-slate-500">270+ prompts</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who Is This For -->
+    <section class="py-24 bg-[#121212]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 animate-reveal">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-4">
+                    Who Is This <span class="text-amber-500">For</span>?
+                </h2>
+                <p class="text-slate-400 max-w-2xl mx-auto">Whether you're a seasoned professional or just getting started with AI, these prompts are designed for you.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-[#1a1a1a] rounded-2xl p-8 border border-white/5 hover:border-white/10 transition-colors animate-reveal">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 flex items-center justify-center mb-6">
+                        <i data-lucide="user-tie" class="w-6 h-6 text-amber-500"></i>
+                    </div>
+                    <h3 class="text-lg font-medium tracking-tight mb-3">Professionals</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Marketers, developers, finance experts, and business owners who want to leverage AI for daily tasks and decision-making.</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-2xl p-8 border border-white/5 hover:border-white/10 transition-colors animate-reveal">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 flex items-center justify-center mb-6">
+                        <i data-lucide="lightbulb" class="w-6 h-6 text-amber-500"></i>
+                    </div>
+                    <h3 class="text-lg font-medium tracking-tight mb-3">Content Creators</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Writers, bloggers, YouTubers, and social media managers looking to scale content production with AI assistance.</p>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-2xl p-8 border border-white/5 hover:border-white/10 transition-colors animate-reveal">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500/10 flex items-center justify-center mb-6">
+                        <i data-lucide="book-open" class="w-6 h-6 text-amber-500"></i>
+                    </div>
+                    <h3 class="text-lg font-medium tracking-tight mb-3">Students & Learners</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">Anyone who wants to learn faster, get homework help, or explore new topics using AI-powered study aids.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What You Get -->
+    <section class="py-24 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 animate-reveal">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-4">
+                    What You'll <span class="text-amber-500">Get</span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                <div class="flex items-start gap-4 bg-[#141414] rounded-2xl p-6 border border-white/5 animate-reveal">
+                    <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-[#0b0b0c] font-bold text-sm">✓</div>
+                    <div>
+                        <h4 class="font-medium mb-1">3000+ Ready-to-Use Prompts</h4>
+                        <p class="text-sm text-slate-500">Copy, paste, and get results instantly</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 bg-[#141414] rounded-2xl p-6 border border-white/5 animate-reveal">
+                    <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-[#0b0b0c] font-bold text-sm">✓</div>
+                    <div>
+                        <h4 class="font-medium mb-1">10+ Category Organization</h4>
+                        <p class="text-sm text-slate-500">Find the right prompt in seconds</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 bg-[#141414] rounded-2xl p-6 border border-white/5 animate-reveal">
+                    <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-[#0b0b0c] font-bold text-sm">✓</div>
+                    <div>
+                        <h4 class="font-medium mb-1">PDF + Notion Template</h4>
+                        <p class="text-sm text-slate-500">Multiple formats for your convenience</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 bg-[#141414] rounded-2xl p-6 border border-white/5 animate-reveal">
+                    <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-[#0b0b0c] font-bold text-sm">✓</div>
+                    <div>
+                        <h4 class="font-medium mb-1">Lifetime Free Updates</h4>
+                        <p class="text-sm text-slate-500">New prompts added regularly</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 bg-[#141414] rounded-2xl p-6 border border-white/5 animate-reveal">
+                    <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-[#0b0b0c] font-bold text-sm">✓</div>
+                    <div>
+                        <h4 class="font-medium mb-1">Bonus: Prompt Engineering Guide</h4>
+                        <p class="text-sm text-slate-500">Learn to create your own prompts</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-4 bg-[#141414] rounded-2xl p-6 border border-white/5 animate-reveal">
+                    <div class="w-10 h-10 rounded-full bg-amber-500 flex items-center justify-center flex-shrink-0 text-[#0b0b0c] font-bold text-sm">✓</div>
+                    <div>
+                        <h4 class="font-medium mb-1">Priority Email Support</h4>
+                        <p class="text-sm text-slate-500">Get help whenever you need it</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-[#121212]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 animate-reveal">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-4">
+                    What Customers <span class="text-amber-500">Say</span>
+                </h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-[#1a1a1a] rounded-2xl p-8 border border-white/5 animate-reveal">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-amber-500">★★★★★</span>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-6">"These prompts completely transformed how I use Bard. I went from getting generic responses to incredibly detailed, professional outputs. Worth every penny!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-500 font-semibold text-sm">SK</div>
+                        <div>
+                            <p class="text-sm font-medium">Sarah K.</p>
+                            <p class="text-xs text-slate-500">Marketing Manager</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-2xl p-8 border border-white/5 animate-reveal">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-amber-500">★★★★★</span>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-6">"As a developer, the programming prompts alone saved me hours. The finance section also helped me create amazing analysis reports. $10 is a steal for this."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-500 font-semibold text-sm">MR</div>
+                        <div>
+                            <p class="text-sm font-medium">Mike R.</p>
+                            <p class="text-xs text-slate-500">Software Developer</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-[#1a1a1a] rounded-2xl p-8 border border-white/5 animate-reveal">
+                    <div class="flex items-center gap-1 mb-4">
+                        <span class="text-amber-500">★★★★★</span>
+                    </div>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-6">"I was skeptical at first, but the 60-day guarantee convinced me. Now I can't imagine working without these prompts. The organization by category is brilliant."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-amber-500/20 flex items-center justify-center text-amber-500 font-semibold text-sm">JL</div>
+                        <div>
+                            <p class="text-sm font-medium">Jessica L.</p>
+                            <p class="text-xs text-slate-500">Content Creator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 relative">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-16 animate-reveal">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-4">
+                    Frequently Asked <span class="text-amber-500">Questions</span>
+                </h2>
+            </div>
+            <div class="space-y-3" id="faq-container">
+                <div class="faq-item bg-[#141414] rounded-2xl border border-white/5 overflow-hidden animate-reveal">
+                    <button class="faq-toggle w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                        <span class="text-sm font-medium pr-4">What format will I receive the prompts in?</span>
+                        <i data-lucide="plus" class="w-5 h-5 text-slate-500 flex-shrink-0 faq-icon transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-sm text-slate-400 leading-relaxed">You'll receive the prompts in both PDF and Notion template formats. The PDF is great for quick reference, while the Notion template allows you to search, filter, and customize prompts easily.</p>
+                    </div>
+                </div>
+                <div class="faq-item bg-[#141414] rounded-2xl border border-white/5 overflow-hidden animate-reveal">
+                    <button class="faq-toggle w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                        <span class="text-sm font-medium pr-4">Do I need any special software to use these?</span>
+                        <i data-lucide="plus" class="w-5 h-5 text-slate-500 flex-shrink-0 faq-icon transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-sm text-slate-400 leading-relaxed">No! All you need is access to Google Bard (which is free). Simply copy a prompt from our collection, paste it into Bard, and get your results. It's that simple.</p>
+                    </div>
+                </div>
+                <div class="faq-item bg-[#141414] rounded-2xl border border-white/5 overflow-hidden animate-reveal">
+                    <button class="faq-toggle w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                        <span class="text-sm font-medium pr-4">How does the 60-day money-back guarantee work?</span>
+                        <i data-lucide="plus" class="w-5 h-5 text-slate-500 flex-shrink-0 faq-icon transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-sm text-slate-400 leading-relaxed">If you're not 100% satisfied with the prompts within 60 days of purchase, simply email us and we'll refund your full amount — no questions asked. We're that confident in the quality.</p>
+                    </div>
+                </div>
+                <div class="faq-item bg-[#141414] rounded-2xl border border-white/5 overflow-hidden animate-reveal">
+                    <button class="faq-toggle w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                        <span class="text-sm font-medium pr-4">Will I receive updates to the prompt collection?</span>
+                        <i data-lucide="plus" class="w-5 h-5 text-slate-500 flex-shrink-0 faq-icon transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-sm text-slate-400 leading-relaxed">Yes! You'll receive lifetime free updates. As we add new prompts and categories, you'll get access to them at no extra cost. We typically add 100+ new prompts every month.</p>
+                    </div>
+                </div>
+                <div class="faq-item bg-[#141414] rounded-2xl border border-white/5 overflow-hidden animate-reveal">
+                    <button class="faq-toggle w-full flex items-center justify-between p-6 text-left" onclick="toggleFaq(this)">
+                        <span class="text-sm font-medium pr-4">Why is it only $10? Is this a scam?</span>
+                        <i data-lucide="plus" class="w-5 h-5 text-slate-500 flex-shrink-0 faq-icon transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer px-6 pb-6">
+                        <p class="text-sm text-slate-400 leading-relaxed">Not a scam at all! We believe in making AI tools accessible to everyone. The low price is a promotional offer — it will increase soon. Plus, you're protected by our 60-day money-back guarantee.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA / Buy Section -->
+    <section id="buy" class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-amber-500/5 via-transparent to-transparent pointer-events-none"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-amber-500/10 rounded-full blur-[150px] pointer-events-none"></div>
+        
+        <div class="max-w-3xl mx-auto px-6 relative z-10">
+            <div class="bg-[#141414] rounded-3xl border border-white/10 p-8 md:p-12 text-center animate-reveal" style="box-shadow: 0 0 60px rgba(245,158,11,0.08);">
+                <div class="inline-flex items-center gap-2 bg-amber-500/10 border border-amber-500/20 rounded-full px-4 py-2 mb-6">
+                    <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-500"></i>
+                    <span class="text-xs font-medium uppercase tracking-wide text-amber-400">Special Offer</span>
+                </div>
+
+                <h2 class="text-3xl md:text-5xl font-medium tracking-tight mb-4">
+                    Get 3000+ Prompts<br><span class="text-amber-500">For Just $10</span>
+                </h2>
+                <p class="text-slate-400 mb-8 max-w-lg mx-auto">That's less than $0.003 per prompt. Invest in your productivity today and save hundreds of hours.</p>
+
+                <!-- Price Box -->
+                <div class="bg-[#0b0b0c] rounded-2xl p-6 mb-8 border border-white/5 inline-block">
+                    <div class="flex items-center gap-4 justify-center">
+                        <span class="text-slate-500 text-xl line-through">$49</span>
+                        <span class="text-amber-500 text-5xl font-bold">$10</span>
+                        <span class="bg-red-500/20 text-red-400 text-xs font-semibold px-3 py-1 rounded-full">SAVE 80%</span>
+                    </div>
+                    <p class="text-xs text-slate-500 mt-2">One-time payment · No subscription</p>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="mb-8">
+                    <button onclick="handlePurchase()" class="animate-pulse-glow inline-flex items-center gap-3 bg-amber-500 text-[#0b0b0c] px-10 py-5 rounded-full text-lg font-bold hover:bg-amber-200 transition-colors">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        GET YOUR COPY NOW!
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        <a href="https://www.checkout-ds24.com/redir/549059/JAIRAMSINGH/" class="absolute inset-0 w-full h-full"></a>
+                    </button>
+                </div>
+
+                <!-- Payment Methods -->
+                <div class="flex items-center justify-center gap-4 mb-8">
+                    <div class="flex items-center gap-2 text-slate-500">
+                        <i data-lucide="credit-card" class="w-4 h-4"></i>
+                        <span class="text-xs">Credit Card</span>
+                    </div>
+                    <div class="w-px h-4 bg-white/10"></div>
+                    <div class="flex items-center gap-2 text-slate-500">
+                        <i data-lucide="wallet" class="w-4 h-4"></i>
+                        <span class="text-xs">PayPal</span>
+                    </div>
+                    <div class="w-px h-4 bg-white/10"></div>
+                    <div class="flex items-center gap-2 text-slate-500">
+                        <i data-lucide="smartphone" class="w-4 h-4"></i>
+                        <span class="text-xs">GPay</span>
+                    </div>
+                </div>
+
+                <!-- Guarantee Badge -->
+                <div class="guarantee-badge rounded-2xl p-6 inline-flex flex-col sm:flex-row items-center gap-4">
+                    <div class="w-16 h-16 rounded-full bg-amber-500/20 flex items-center justify-center flex-shrink-0">
+                        <i data-lucide="shield-check" class="w-8 h-8 text-amber-500"></i>
+                    </div>
+                    <div class="text-left">
+                        <p class="text-base font-semibold text-amber-400">100% 60-Day Money-Back Guarantee</p>
+                        <p class="text-xs text-slate-400 mt-1">If you're not completely satisfied, get a full refund. No questions asked, no hassle.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-2">
+                    <div class="w-7 h-7 bg-amber-500 rounded-lg flex items-center justify-center">
+                        <i data-lucide="sparkles" class="w-4 h-4 text-[#0b0b0c]"></i>
+                    </div>
+                    <span class="text-sm font-semibold">BardPrompts</span>
+                </div>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-xs text-slate-500 hover:text-slate-300 transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-xs text-slate-500 hover:text-slate-300 transition-colors">Terms of Service</a>
+                    <a href="#" class="text-xs text-slate-500 hover:text-slate-300 transition-colors">Contact</a>
+                    <a href="#" class="text-xs text-slate-500 hover:text-slate-300 transition-colors">Refund Policy</a>
+                </div>
+                <p class="text-xs text-slate-600">© 2025 BardPrompts. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Buy Bar (Mobile) -->
+    <div id="sticky-buy" class="sticky-buy fixed bottom-0 left-0 w-full z-50 bg-[#121212]/95 backdrop-blur-lg border-t border-white/10 p-4 md:hidden">
+        <div class="flex items-center justify-between gap-4">
+            <div>
+                <p class="text-xs text-slate-500 line-through">$49</p>
+                <p class="text-xl font-bold text-amber-500">Only $10</p>
+            </div>
+            <a href="#buy" class="bg-amber-500 text-[#0b0b0c] px-6 py-3 rounded-full text-sm font-bold hover:bg-amber-200 transition-colors flex items-center gap-2">
+                Buy Now
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast fixed bottom-24 md:bottom-8 left-1/2 -translate-x-1/2 z-[100] bg-[#1a1a1a] border border-amber-500/30 rounded-2xl px-6 py-4 flex items-center gap-3 shadow-2xl">
+        <div class="w-8 h-8 rounded-full bg-green-500/20 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="check" class="w-4 h-4 text-green-400"></i>
+        </div>
+        <div>
+            <p class="text-sm font-medium" id="toast-title">Success!</p>
+            <p class="text-xs text-slate-400" id="toast-msg">Redirecting to checkout...</p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Sticky Buy Bar
+        const stickyBuy = document.getElementById('sticky-buy');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 600) {
+                stickyBuy.classList.add('visible');
+            } else {
+                stickyBuy.classList.remove('visible');
+            }
+        });
+
+        // FAQ Toggle
+        function toggleFaq(btn) {
+            const item = btn.closest('.faq-item');
+            const answer = item.querySelector('.faq-answer');
+            const icon = item.querySelector('.faq-icon');
+            const isOpen = answer.classList.contains('open');
+
+            // Close all
+            document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+            document.querySelectorAll('.faq-icon').forEach(i => i.style.transform = 'rotate(0deg)');
+
+            // Open clicked if was closed
+            if (!isOpen) {
+                answer.classList.add('open');
+                icon.style.transform = 'rotate(45deg)';
+            }
+        }
+
+        // Purchase Handler
+        function handlePurchase() {
+            showToast('Redirecting...', 'Taking you to the secure checkout page.');
+            // Simulate redirect after delay
+            setTimeout(() => {
+                showToast('Demo Mode', 'This is a landing page demo. Connect your payment gateway here.');
+            }, 2000);
+        }
+
+        // Toast
+        function showToast(title, msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-msg').textContent = msg;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+
+        // Smooth reveal on scroll (fallback for browsers without animation-timeline)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    entry.target.style.filter = 'blur(0)';
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.animate-reveal').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.filter = 'blur(4px)';
+            el.style.transition = 'all 0.8s ease-out';
+            observer.observe(el);
+        });
+
+        // Counter Animation
+        function animateCounters() {
+            // Simple visual effect - counters already shown as static text
+        }
+    </script>
+</body>
+</html>
